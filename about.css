@@ -1,0 +1,79 @@
+.abtimage1 {
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    border: 5px solid black;
+    border-radius: 15px;
+}
+
+.card {
+    justify-content: center;
+    text-align: center;
+    font: bold;
+}
+
+.card1 h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.content {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    font-size: 25px;
+    font-style: italic;
+}
+
+.content img {
+    width: 200px;
+    height: auto;
+    border: 5px solid black;
+    border-radius: 15px;
+}
+
+.crad2 h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+
+.principal-container{
+    flex-direction: row-reverse;
+    font-style: italic;
+    display:flex;
+    gap:40px;
+    align-items:flex-start;
+    margin:40px 0;
+}
+
+.principal-photo{
+    text-align:center;
+    max-width:260px;
+}
+
+.principal-photo img{
+    width:100%;
+    border-radius:15px;
+    border:5px solid black;
+}
+
+.principal-text{
+    flex:1;
+    font-size:26px;
+    font-style: italic;
+    line-height:1.8;
+}
+
+@media(max-width:768px){
+
+.principal-container{
+    flex-direction:column;
+    align-items:center;
+}
+
+.principal-text{
+    text-align:justify;
+}
+
+}

@@ -1,0 +1,135 @@
+/* Table Container */
+.table-container {
+    overflow-x: auto;
+    margin-top: 30px;
+}
+
+/* Table Styling */
+.achievement-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: Arial, sans-serif;
+}
+
+/* Header */
+.achievement-table thead {
+    background: #9b84c3;
+    color: white;
+}
+
+.achievement-table th {
+    padding: 15px;
+    text-align: left;
+    font-size: 16px;
+}
+
+/* Body Rows */
+.achievement-table td {
+    padding: 12px;
+    border: 1px solid #ddd;
+}
+
+/* Alternating Row Colors */
+.achievement-table tbody tr:nth-child(odd) {
+    background-color: #6f6482;
+    color: white;
+}
+
+.achievement-table tbody tr:nth-child(even) {
+    background-color: #b7aacd;
+}
+
+/* Hover Effect */
+.achievement-table tbody tr:hover {
+    background-color: #4e4760;
+    color: white;
+    transition: 0.3s;
+}
+
+
+
+.academic-achievements {
+    padding: 40px 8%;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 25px;
+}
+
+.achievement-card {
+    display: flex;
+    flex-direction: column;
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    transition: 0.3s;
+
+}
+
+.achievement-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.achievement-card p {
+    /* flex-direction: column; */
+    font-weight: bold;
+    color: #333;
+}
+
+/* hover effect */
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+} 
+
+
+
+.achievements-section {
+    padding: 40px 8%;
+}
+
+.achievements-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+/* Card */
+
+.achievement-card {
+    background: white;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: 0.3s;
+}
+
+/* Image */
+
+.achievement-card img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    object-fit: contain;
+}
+
+/* Hover animation */
+
+.achievement-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, 0.2);
+}

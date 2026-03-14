@@ -1,0 +1,210 @@
+/* GENERAL */
+
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#f4f6f9;
+color:#000;
+transition:background 0.4s,color 0.4s;
+}
+
+/* WATERMARK */
+
+.watermark{
+position:fixed;
+top:50%;
+left:50%;
+transform:translate(-50%,-50%);
+background-image:url("Childrens-Education-Society logo.png");
+background-repeat:no-repeat;
+background-size:400px;
+width:400px;
+height:400px;
+opacity:0.15;
+pointer-events:none;
+z-index:-1;
+}
+
+/* HEADER */
+
+header{
+text-align:center;
+padding:20px;
+background:#002147;
+color:white;
+}
+
+header img{
+position:absolute;
+width:100px;
+left:20px;
+border-radius:20px;
+}
+
+/* DARK MODE SWITCH */
+
+.switch{
+position:absolute;
+top:15px;
+right:20px;
+width:60px;
+height:30px;
+}
+
+.switch input{
+opacity:0;
+width:0;
+height:0;
+}
+
+.slider{
+position:absolute;
+cursor:pointer;
+background:#ccc;
+border-radius:34px;
+top:0;
+left:0;
+right:0;
+bottom:0;
+transition:0.4s;
+}
+
+.slider:before{
+content:"";
+position:absolute;
+height:22px;
+width:22px;
+left:4px;
+bottom:4px;
+background:white;
+border-radius:50%;
+transition:0.4s;
+}
+
+input:checked + .slider{
+background:#2196F3;
+}
+
+input:checked + .slider:before{
+transform:translateX(30px);
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+background:#003366;
+}
+
+.nav-left a,
+.nav-right a{
+color:white;
+text-decoration:none;
+margin:0 12px;
+font-weight:500;
+}
+
+.nav-left a:hover{
+color:#ffcc00;
+}
+
+/* NAV BUTTON */
+
+.nav-btn{
+padding:6px 14px;
+border-radius:20px;
+border:1px solid white;
+transition:0.3s;
+}
+
+.nav-btn:hover{
+background:white;
+color:#003366;
+}
+
+/* SECTIONS */
+
+.section{
+padding:50px 10%;
+}
+
+/* CARDS */
+
+.card,
+.event-card,
+.program-card{
+background:white;
+color:black;
+padding:25px;
+margin:20px 0;
+border-radius:12px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+/* GALLERY */
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.gallery img{
+width:100%;
+height:200px;
+object-fit:cover;
+border-radius:15px;
+transition:0.3s;
+}
+
+.gallery img:hover{
+transform:scale(1.05);
+}
+
+/* FOOTER */
+
+footer{
+background:black;
+color:white;
+display:flex;
+justify-content:center;
+align-items:center;
+height:30px;
+}
+
+/* SCROLL ANIMATION */
+
+.fade{
+opacity:0;
+transform:translateY(50px);
+transition:all 0.8s ease;
+}
+
+.fade.show{
+opacity:1;
+transform:translateY(0);
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:24px;
+}
+
+.navbar{
+flex-direction:column;
+}
+
+nav a{
+display:block;
+margin:10px;
+}
+
+}
